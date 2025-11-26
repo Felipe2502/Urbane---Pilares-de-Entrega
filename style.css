@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    --primary-color1: #1D2A36C7;
+    --primary-color2: #fffeff;
+    --primary-color3: #B4CE13;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.urbane_logo {
+    max-width: 180px;
+    z-index: 1;
+    position: relative;
+    top: 7px;
+    left: 30%;
+}
+
+
+nav {
+    text-align: center;
+    background-color: var(--primary-color1);
+    height: 18vh;
+    position: relative;
+    top: -50px;
+}
+
+li,
+a {
+    display: inline-block;
+    flex-direction: column;
+    padding: 0px 11px;
+    color: var(--primary-color2);
+    text-decoration: none;
+    position: relative;
+    top: 24px;
+    left: 3%;
+    font-size: 10pt;
+}
+
+.inputcliente {
+    background-color: var(--primary-color3);
+    width: 152px;
+    height: 8vh;
+    border-radius: 5px 5px 5px 5px;
+    border: none;
+    float: right;
+    position: relative;
+    top: -140px;
+    right: 13%;
+    cursor: pointer;
+}
+
+span {
+    float: right;
+    position: relative;
+    top: -127px;
+    color: #2D4717;
+    right: 5%;
+    font-size: 9pt;
+    font-weight: bold;
+    text-align: center;
+}
+
+.titulopilares {
+    padding-left: 7%;
+    font-size: 35px;
+    position: relative;
+    top: 62px;
+}
+
+.card1 {
+    position: relative;
+    top: 110px;
+    left: 7%;
+    background-color: var(--primary-color1);
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-color: var(--primary-color3);
+    border-radius: 4px 4px 4px 4px;
+    max-width: 246px;
+    height: 46vh;
+}
+
+.localizador_logo {
+    max-width: 70px;
+    mix-blend-mode: multiply;
+    position: relative;
+    right: 40%;
+    top: -20px;
+}
+
+.paragrafo1 {
+    font-size: 16pt;
+    color: var(--primary-color2);
+    position: relative;
+    top: 6%;
+}
+
+.paragrafo2 {
+    color: #B1B1B1;
+    position: relative;
+    top: 20px;
+}
+
+.card2 {
+    position: relative;
+    left: 30%;
+    top: -227px;
+    background-color: var(--primary-color1);
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-color: var(--primary-color3);
+    border-radius: 4px 4px 4px 4px;
+    max-width: 246px;
+    height: 46vh;
+}
+
+.rentabilidade_logo {
+    max-width: 70px;
+    position: relative;
+    right: 11%;
+    top: -20px;
+}
+
+.paragrafo3 {
+    font-size: 16pt;
+    color: var(--primary-color2);
+    position: relative;
+    top: -5px;
+    right: 9%;
+}
+
+.paragrafo4 {
+    color: #B1B1B1;
+    position: relative;
+    top: 15px;
+    right: 9%;
+    font-size: 11pt;
+}
+
+.card3 {
+    background-color: var(--primary-color1);
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-color: var(--primary-color3);
+    border-radius: 4px 4px 4px 4px;
+    max-width: 246px;
+    height: 46vh;
+    position: relative;
+    left: 53%;
+    top: -564px;
+}
+
+.conexao_logo {
+    max-width: 120px;
+    mix-blend-mode: multiply;
+    position: relative;
+    right: 30%;
+    top: -40px;
+}
+
+.paragrafo5 {
+    color: var(--primary-color2);
+    font-size: 16pt;
+    position: relative;
+    top: -30px;
+}
+
+.paragrafo6 {
+    color: #B1B1B1;
+    font-size: 11pt;
+    position: relative;
+    top: -9px;
+}
+
+.card5 {
+    background-color: var(--primary-color1);
+    padding: 20px 20px 20px 20px;
+    border-style: solid;
+    border-color: var(--primary-color3);
+    border-radius: 4px 4px 4px 4px;
+    max-width: 246px;
+    height: 46vh;
+    position: relative;
+    left: 76%;
+    top: -900px;
+}
+
+.sustentabilidade_logo {
+    max-width: 60px;
+    mix-blend-mode: multiply;
+    position: relative;
+    top: -20px;
+    right: 16%;
+}
+
+.paragrafo7 {
+    color: var(--primary-color2);
+    font-size: 16pt;
+    position: relative;
+    top: 10%;
+}
+
+.paragrafo8 {
+    color: #B1B1B1;
+    font-size: 11pt;
+    position: relative;
+    top: 17%;
+}
+
+.card6 {
+    background-color: #395022;
+    position: relative;
+    top: -840px;
+    height: 88vh;
+}
+
+.titulo {
+    text-align: left;
+    font-size: 37pt;
+    position: relative;
+    color: var(--primary-color2);
+    left: 7%;
+    top: 9%;
+}
+
+.paragrafo9 {
+    color: var(--primary-color2);
+    font-size: 13pt;
+    position: relative;
+    top: 13%;
+    left: 7%;
+}
+
+.paragrafo10 {
+    color: var(--primary-color2);
+    font-size: 13pt;
+    position: relative;
+    top: 18%;
+    left: 7%;
+}
+
+.paragrafo11 {
+    color: var(--primary-color2);
+    font-size: 13pt;
+    position: relative;
+    top: 23%;
+    left: 7%;
+}
+
+.paragrafo12 {
+    color: var(--primary-color2);
+    font-size: 13pt;
+    position: relative;
+    top: 26%;
+    left: 7%;
+}
+
+.card7 {
+    background-color: #848935;
+    position: relative;
+    top: -840px;
+    height: 40vh;
+}
+
+.titulourbane {
+    color: var(--primary-color2);
+    padding-left: 7%;
+    position: relative;
+    top: 10%;
+}
+
+.pequipe {
+    color: var(--primary-color2);
+    font-size: 13pt;
+    padding-left: 7%;
+    position: relative;
+    top: 26%;
+}
+
+.inputnome {
+    position: relative;
+    left: 29%;
+    height: 6vh;
+    max-width: 146px;
+}
+
+.inputemail {
+    max-width: 260px;
+    width: 220px;
+    height: 6vh;
+    position: relative;
+    left: 41%;
+    top: -42px;
+}
+
+.inputzapp {
+    width: 220px;
+    max-width: 260px;
+    height: 6vh;
+    position: relative;
+    left: 58%;
+    top: -84px;
+}
+
+.inputassinatura {
+    background-color: #B4CE13;
+    max-width: 150px;
+    width: 135px;
+    height: 6vh;
+    border-radius: 6px;
+    border: none;
+    float: right;
+    position: relative;
+    right: 15%;
+    top: -124px;
+    cursor: pointer;
+}
